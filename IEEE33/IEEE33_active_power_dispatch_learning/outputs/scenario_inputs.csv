@@ -1,0 +1,2 @@
+time_index,day,hour,load_source,p_load_total_mw,q_load_total_mvar,pv_buses,pv_available_total_mw,pv_profile_columns
+12,1,12,timeseries,1.8340999999999996,1.0373999999999999,"7,14,18,25,30,33",1.8079319999999999,"solar_1_original,solar_2_mild_random,solar_3_cloudy,solar_4_east_shifted,solar_5_west_shifted,solar_6_mixed_distributed"
